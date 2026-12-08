@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Emmanuel 👋
 
-<!--
-**Zhadownord/Zhadownord** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Web developer and Cybersecurity Engineering student in Aguascalientes, Mexico.**
+I build and maintain websites, and I'm growing my work in Linux and networking.
 
-Here are some ideas to get you started:
+## What I can help with
+- **Websites:** landing pages and business sites with HTML, CSS, JavaScript and React
+- **Maintenance:** bug fixes, content changes, updates and backups
+- **Linux:** basic server setup, deployment and troubleshooting
+- **Networking:** DNS, domains, SSL and network design in Cisco Packet Tracer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- [DEV BY EMMA](https://devbyemma.com): my freelance web development site
+- [Portfolio](https://github.com/Zhadownord/portafolio): portfolio website built with React and Vite
+- [Caesar & Atbash cipher](https://github.com/Zhadownord/Redes-inal-mbricas---Cesar-Atbash): tool to encrypt and decrypt text
+
+## Training
+- Cybersecurity Engineering, Instituto Tecnológico de Aguascalientes (expected 2027)
+- Front-End Developer, Coursera
+- Introduction to Cisco Packet Tracer, Cisco Networking Academy
+
+## Work with me
+Open to freelance projects and job opportunities, in Spanish or English.
+
+[Website](https://devbyemma.com) · [Upwork](https://www.upwork.com/freelancers/~018a74ed54ae5a143a)
